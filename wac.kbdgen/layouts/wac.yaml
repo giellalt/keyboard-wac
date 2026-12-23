@@ -6,6 +6,9 @@ android:
   config:
     spellerPackageKey: https://pahkat.uit.no/main/packages/speller-wac?channel=nightly&platform=mobile
     spellerPath: wac.bhfst
+    # These replace the two lines above, which only older versions of kbdgen read.
+    proofingPackage: main/proofing-wac
+    proofingTag: wac
   primary:
     layers:
       default: |
@@ -31,6 +34,9 @@ iOS:
   config:
     spellerPackageKey: https://pahkat.uit.no/main/packages/speller-wac?channel=nightly&platform=mobile
     spellerPath: wac.bhfst
+    # These replace the two lines above, which only older versions of kbdgen read.
+    proofingPackage: main/proofing-wac
+    proofingTag: wac
   primary:
     layers:
       default: |
